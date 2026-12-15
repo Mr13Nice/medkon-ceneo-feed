@@ -4,12 +4,12 @@
 ids_basic.txt
 ids_avene_spf.txt
 ids_avene_sun_09_06_2026.txt
-ids_producer_boiron_16_06_2026.txt
-ids_producer_heel_16_06_2026.txt
+ids_producer_boiron_15_12_2026.txt
+ids_producer_heel_15_12_2026.txt
 ids_omron_23_06_2026.txt
 ids_natur_glam_23_06_2026.txt
 ids_fenistil_23_06_2026.txt
-ids_producer_lehning_23_06_2026.txt
+ids_producer_lehning_15_12_2026.txt
 ids_allergika_24_11_2026.txt
 ids_otrivin_23_06_2026.txt
 ids_fertistim_23_06_2026.txt
