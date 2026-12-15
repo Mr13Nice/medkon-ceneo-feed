@@ -12,7 +12,6 @@ ids_fenistil_23_06_2026.txt
 ids_producer_lehning_23_06_2026.txt
 ids_allergika_24_11_2026.txt
 ids_otrivin_23_06_2026.txt
-ids_producer_nutro_pharma_23_06_2026.txt
 ids_fertistim_23_06_2026.txt
 ids_swederm_20_08_2026.txt
 ids_seboradin_16_07_2026.txt
@@ -48,3 +47,7 @@ ids_oilatum_15_12_2026.txt
 ids_physiogel_15_12_2026.txt
 ids_producer_nuxe_15_12_2026.txt
 ids_producer_pharmabest_15_12_2026.txt
+ids_producer_oleofarm_15_12_2026.txt
+ids_orteza_15_12_2026.txt
+ids_producer_nutro_pharma_15_12_2026.txt
+ids_producer_qpharma_15_12_2026.txt
