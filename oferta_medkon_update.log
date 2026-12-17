@@ -527,3 +527,10 @@
 2026-12-15 11:13:21 Kopia poprzedniego pliku: C:\Users\PC\Documents\Medkon backup\Medkon\ceneo_vsc\oferta_medkon.xml.bak
 2026-12-15 11:13:21 Gotowe: C:\Users\PC\Documents\Medkon backup\Medkon\ceneo_vsc\oferta_medkon.xml
 2026-12-15 11:13:21 Liczba ofert: 10966
+2026-12-17 09:59:37 Pobieram: https://medkon.pl/module/ceneo_xml/generate?secure_key=02f527f2c560e9b762d0025ef90d2179&id_shop=1&show_output=0
+2026-12-17 10:00:13 Odpowiedz nie jest XML. Znaleziono link do pobrania.
+2026-12-17 10:00:13 Pobieram: https://medkon.pl/module/ceneo_xml/download?secure_key=02f527f2c560e9b762d0025ef90d2179&id_shop=1&show_output=0
+2026-12-17 10:01:39 Przygotowuje XML do walidacji.
+2026-12-17 10:01:45 Kopia poprzedniego pliku: C:\Users\PC\Documents\Medkon backup\Medkon\ceneo_vsc\oferta_medkon.xml.bak
+2026-12-17 10:01:45 Gotowe: C:\Users\PC\Documents\Medkon backup\Medkon\ceneo_vsc\oferta_medkon.xml
+2026-12-17 10:01:45 Liczba ofert: 10990
